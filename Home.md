@@ -13,7 +13,10 @@ TEA Project包含了太多创新概念, 理解起来很可能有一个难度. �
 ## TEA Project是介于区块链和云计算之间的去中心化云计算平台
 它的目标是提供给一个类似于现有的云计算应用平台但是完全去中心化. 想象一下现在的Amazon, Google, Azure, 阿里云, 腾讯云. 只不过这些服务都是由各自分散的矿工在去中心化的原则下组织起来的. 类比于出租车行业. Uber它使用移动互联网云技术把原先的出租车公司的颠覆了, TEA进一步把它变成区块链支持下的AI自动驾驶. 就是说连Uber这样一个中心化的公司都不再需要. 所有自动驾驶出租车(比如叫矿机)都属于个人(比如叫矿工), 他们加入一个挖矿网络(比如TEA project), 然后自动帮主人挣钱. 平台还不收取佣金. 那么平台和平台开发者如何收益? 简单地说就是通过拍卖有限的NFT(比如茶树)资源来为DAO运转提供资金.
 希望上述例子可以帮助你理解TEA的整体运作模式. 
-请参考[中文Teaser](https://github.com/tearust/tea-docs/blob/main/chn/chn_teaser.md)和[代币经济设计(有些过时,需要update)](https://github.com/tearust/tea-docs/blob/main/chn/chn_token_economy.md)
+请参考:
+- [中文Teaser](https://github.com/tearust/tea-docs/blob/main/chn/chn_teaser.md)
+- [代币经济设计(有些过时,需要update)](https://github.com/tearust/tea-docs/blob/main/chn/chn_token_economy.md)
+- [TEA和其他区块链项目哲学思想上的根本不同](https://github.com/tearust/tea-docs/blob/main/chn/chn_differences.md)
 
 ## TEA的三类角色. 请对号入座.
 有三种不同角色在TEA Project的生态中活跃. 
