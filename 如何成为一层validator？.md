@@ -4,7 +4,9 @@ tea project 采用substrate开发，并使用Polkadot的npos共识。成为验�
 # 步骤一：获取session key 
 
 运行命令：
-<p> curl -H "Content-Type: application/json" -d '{"id":1, "jsonrpc":"2.0", "method": "author_rotateKeys", "params":[]}' http://localhost:9933 <p>
+```
+curl -H "Content-Type: application/json" -d '{"id":1, "jsonrpc":"2.0", "method": "author_rotateKeys", "params":[]}' http://localhost:9933 
+```
 
 # 步骤二：将自己的账户与session key 绑定。
 
