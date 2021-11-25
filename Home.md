@@ -66,7 +66,7 @@ TEA Project不会有空投. 但是TEA Project会通过挖矿竞赛的方式把CM
 
 ## 对于机构投资者
 
-TEA Project在2021年6月进行过种子轮融资. 包括HashKey在内的一批顶级VC都以机构投资者的身份获得了10%的CML代币. 很快TEA Project会开始第二轮融资. 如果您是合格投资机构, 请和我们联系.
+TEA Project在2021年6月进行过种子轮融资. 包括HashKey在内的一批顶级VC都以机构投资者的身份获得了10%的CML代币. 很快TEA Project会开始第二轮融资. 如果您是合格投资机构, 请和我们联系. info@teaproject.org
 
 ## 一级市场的CML代币数量有限而且只会分配给对TEA Project有足够理解和认识的机构和个人
 
