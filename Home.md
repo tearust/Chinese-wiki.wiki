@@ -54,7 +54,7 @@ TEA代币不是从ICO或者开发团队在Genesis Block中无中生有造出来�
 
 和TEA不同, CML作为NFT代币是可以合法销售的. 请参考下文如何获得CML
 
-# 如何获得CML NFT?
+# [[如何获得CML NFT?]]
 
 ## 对于个人投资者
 TEA Project不会有空投. 但是TEA Project会通过挖矿竞赛的方式把CML分配给社区贡献者.
