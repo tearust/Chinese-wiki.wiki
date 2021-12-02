@@ -41,7 +41,7 @@ TEA Project包含了太多创新概念, 理解起来很可能有一个难度. �
 [[如果发生大规模节点攻击，节点突然失信，如何纠错？响应时间多长？]]
 
 ## 社区问答Q&A
-点击[这里]看中文社区的讨论(https://github.com/tearust/Chinese-wiki/wiki/%E7%A4%BE%E5%8C%BA%E9%97%AE%E9%A2%98Q&A)
+点击[这里](https://github.com/tearust/Chinese-wiki/wiki/%E7%A4%BE%E5%8C%BA%E9%97%AE%E9%A2%98Q&A)看中文社区的讨论
 
 # 挖矿竞赛
 ## 挖矿竞赛最重要的必读
