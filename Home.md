@@ -48,7 +48,7 @@ TEA Project包含了太多创新概念, 理解起来很可能有一个难度. �
 所有参赛者必须阅读和同意[[挖矿竞赛必须了解和同意的重要声明]]. 这里事关自身财产和利益, 请在此确认你已经阅读并同意.
 
 ## 挖矿竞赛的规则和新手必读
-英文的竞赛新手必读在[这里](https://github.com/tearust/teaproject/wiki/%5ENewbie-Mining-Contest-Getting-Started-Guide%5E). 希望哪位中文社区成员帮助翻译成中文. 多谢!
+[[第7赛季的介绍和奖励规则]]
 # [[从哪儿可以购买TEA代币和CML代币?]]
 ## TEA代币
 TEA代币不是从ICO或者开发团队在Genesis Block中无中生有造出来的. 和BTC一样的哲学思想, 每一个TEA都是矿工自己挖出来的. 所以在TEA Project主网启动之前和启动瞬间, 除了维持第一笔基础交易的极少量(比如0.01T)此外, 世界上是没有TEA代币的. 这样的设计使得TEA可以成为合法的Utility Token,从而比较容易通过SEC的认定从而比较顺利合法在各种交易所交易.
