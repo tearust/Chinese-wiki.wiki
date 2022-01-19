@@ -1,1 +1,1 @@
-联系渠道: [Home](Teaproject.org) [Twitter](https://twitter.com/teaprojectorg) [Github](github.com/tearust) [Telegram](https://t.me/teaprojectorg) [Youtube](https://www.youtube.com/channel/UChYmd52JIe0zTdIdXHLK7WQ) 微信群(需要在Telegram中索取最新的QRcode加入)
+联系渠道: [Home](Teaproject.org) [Twitter](https://twitter.com/teaprojectorg) [Github](github.com/tearust) [Telegram](https://t.me/teaprojectorg) [Youtube](https://www.youtube.com/channel/UChYmd52JIe0zTdIdXHLK7WQ) 中文电报(https://t.me/+oenTLqqIomcwMDIx)
